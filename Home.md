@@ -7,6 +7,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
 1. [Additional generators](#additional-generators-)
    * [API](#api-)
      * [tools](#tools-)
+       * [askForGitInit(dir)](#askforgitinitdir-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -79,13 +80,13 @@ exports.run = async function() {
 };
 ```
 
-### API [&uarr;](#Additional generators-)]
+### API [[&uarr;](#additional-generators-)]
 
-#### tools [&uarr;](#api-)]
+#### tools [[&uarr;](#api-)]
 
 The `tools` namespace contains a look of useful methods, which extends the underlying generator instance.
 
-##### askForGitInit(dir) [&uarr;](#tools-)]
+##### askForGitInit(dir) [[&uarr;](#tools-)]
 
 Asks if a `git init` should be executed in a specific directory.
 
