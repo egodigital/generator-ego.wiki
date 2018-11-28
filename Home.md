@@ -13,6 +13,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [copyAll()](#copyall-)
        * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
        * [createGitIgnore(outDir, entries)](#creategitignore-outdir-entries-)
+       * [downloadGitRepo(repo, dest)](#downloadgitrepo-repo-dest-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -176,4 +177,40 @@ this.tools.createGitIgnore('/target/dir', [
 ]);
 ```
 
+##### downloadGitRepo(repo, dest) [[&uarr;](#tools-)]
 
+Downloads a Git repository to a specific directory.
+
+```javascript
+await this.tools.downloadGitRepo(
+    'https://github.com/egodigital/generator-ego',
+    '/path/to/target'
+);
+```
+
+If the repository contains a `.yo-ego.js` file, the hooks inside there are executed after download.
+
+For that case, you can implement a public `downloaded()` function
+
+```javascript
+const fs = require('fs');
+
+/**
+ * e: {
+ *   "dir": <the root directory of the downloaded git repository>
+ *   "generator": <the underlying generator instance>
+ *   "repository": <the path / url of the downloaded repository>
+ * }
+ **/
+exports.downloaded = async function(e) {
+    // 'this' contains the underlying Generator
+    // instance based on: http://yeoman.io/generator/Generator.html
+
+    this.log("Hello from '.yo-ego.js' ,,, writing 'test.txt' ...");
+    fs.writeFileSync(
+        e.dir + '/test.txt',
+        `Test from downloaded Git repo: ${ new Date() }`,
+        'utf8'
+    );
+};
+```
