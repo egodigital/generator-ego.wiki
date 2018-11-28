@@ -79,14 +79,17 @@ exports.run = async function() {
 };
 ```
 
-### API [[&uarr;](#Additional generators-)]
+### API [&uarr;](#Additional generators-)]
 
-#### tools [[&uarr;](#api-)]
+#### tools [&uarr;](#api-)]
 
 The `tools` namespace contains a look of useful methods, which extends the underlying generator instance.
 
-##### askForGitInit() [[&uarr;](#tools-)]
+##### askForGitInit(dir) [&uarr;](#tools-)]
 
 Asks if a `git init` should be executed in a specific directory.
 
-
+```javascript
+await this.tools
+          .askForGitInit('/path/where/to/run/git_init');
+```
