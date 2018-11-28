@@ -9,7 +9,9 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
      * [tools](#tools-)
        * [askForGitInit(dir)](#askforgitinitdir-)
        * [askForNameAndTitle()](#askfornameandtitle-)
-       * [askForOpenVSCode(dir, files)](#askforopenvscodedirfiles-)
+       * [askForOpenVSCode(dir, files)](#askforopenvscodedir-files-)
+       * [copyAll()](#copyall-)
+       * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -131,4 +133,24 @@ const OPTIONAL_FILES_TO_OPEN = [
 await this.tools
           .askForOpenVSCode('/the/dir/vscode/should/open/after/start',
                             OPTIONAL_FILES_TO_OPEN);
+```
+
+##### copyAll() [[&uarr;](#tools-)]
+
+Copies all files from a source directory to a destination (with sub elements).
+
+```javascript
+this.tools
+    .copyAll('/source/dir', '/destination/dir');
+```
+
+##### copyREADME(from, to, data) [[&uarr;](#tools-)]
+
+Copies an existing `README.md` file to a destination and renders it as [ejs template](https://ejs.co/).
+
+```javascript
+this.tools.copyREADME('/source/dir', '/destination/dir', {
+   'var_template_1': 5979,
+   'var_template_2': 23979,
+});
 ```
