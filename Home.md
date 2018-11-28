@@ -1,12 +1,14 @@
-# generator-ego
+# generator-ego Wiki
 
 This following wiki describes how to use the `ego` generator for [Yeoman](http://yeoman.io/). 
 
-1. [Additional generators](#additional-generators)
-   * [API](#api)
-     * [tools](#tools)
+# Table of contents
 
-## Additional generators
+1. [Additional generators](#additional-generators-)
+   * [API](#api-)
+     * [tools](#tools-)
+
+## Additional generators [[&uarr;](#table-of-contents)]
 
 Create a `yo-ego.js` file inside your home directory and use the following skeleton:
 
@@ -77,13 +79,13 @@ exports.run = async function() {
 };
 ```
 
-### API
+### API [[&uarr;](#Additional generators-)]
 
-#### tools
+#### tools [[&uarr;](#api-)]
 
 The `tools` namespace contains a look of useful methods, which extends the underlying generator instance.
 
-##### askForGitInit()
+##### askForGitInit() [[&uarr;](#tools-)]
 
 Asks if a `git init` should be executed in a specific directory.
 
