@@ -234,7 +234,7 @@ Returns a full, joined path relative to the `.generator-ego` inside the current 
 
 ```javascript
 // a possible result can be:
-// '/home/bgates/1/Two/3rd'
+// '/home/bgates/.generator-ego/1/Two/3rd'
 const FULL_PATH = this.tools.homePath(
     '1', 'Two', '3rd'
 );
