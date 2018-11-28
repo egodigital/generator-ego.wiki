@@ -249,7 +249,8 @@ const FULL_PATH = this.tools.homePath(
 Short path to [generator's](http://yeoman.io/generator/Generator.html) `log()` function.
 
 ```javascript
-this.log('Lorem ispum');
+this.tools
+    .log('Lorem ispum');
 ```
 
 ##### prompt() [[&uarr;](#tools-)]
@@ -259,7 +260,7 @@ Short path to [generator's](http://yeoman.io/generator/Generator.html) `prompt()
 s. [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/) for more details.
 
 ```javascript
-const RESULT = await this.prompt([{
+const RESULT = await this.tools.prompt([{
     type: 'input',
     name: 'the_users_name',
     message: 'Whats your name?:',
