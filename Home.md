@@ -8,6 +8,8 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
    * [API](#api-)
      * [tools](#tools-)
        * [askForGitInit(dir)](#askforgitinitdir-)
+       * [askForNameAndTitle()](#askfornameandtitle-)
+       * [askForOpenVSCode(dir, files)](#askforopenvscodedirfiles-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -93,4 +95,40 @@ Asks if a `git init` should be executed in a specific directory.
 ```javascript
 await this.tools
           .askForGitInit('/path/where/to/run/git_init');
+```
+
+##### askForNameAndTitle() [[&uarr;](#tools-)]
+
+Asks the user for project name and title.
+
+```javascript
+/**
+ * NAME_AND_TITLE:
+ *
+ * {
+ *   "fileName": <'name' property encoded for use as file or folder name>,
+ *   "getDestinationDir()": <returns the full path for the projects target directory>,
+ *   "mkDestinationDir()": <creates the destination directory for the new project>,
+ *   "name": <name in lower case chars>,
+ *   "title": <project title>
+ * }
+ */
+const NAME_AND_TITLE =
+    await this.tools
+              .askForNameAndTitle();
+```
+
+##### askForOpenVSCode(dir, files) [[&uarr;](#tools-)]
+
+Asks the user if [Visual Studio Code](https://code.visualstudio.com/) should be opened for a directory.
+
+```javascript
+const OPTIONAL_FILES_TO_OPEN = [
+    '/file_1/to/open',
+    '/file_2/to/open'
+];
+
+await this.tools
+          .askForOpenVSCode('/the/dir/vscode/should/open/after/start',
+                            OPTIONAL_FILES_TO_OPEN);
 ```
