@@ -12,8 +12,10 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [askForOpenVSCode(dir, files)](#askforopenvscodedir-files-)
        * [copyAll()](#copyall-)
        * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
-       * [createGitIgnore(outDir, entries)](#creategitignore-outdir-entries-)
-       * [downloadGitRepo(repo, dest)](#downloadgitrepo-repo-dest-)
+       * [createGitIgnore(outDir, entries)](#creategitignoreoutdir-entries-)
+       * [downloadGitRepo(repo, dest)](#downloadgitreporepo-dest-)
+       * [encodeHtml(str)](#encodehtmlstr-)
+       * [homePath(paths)](#homepathpaths-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -213,4 +215,27 @@ exports.downloaded = async function(e) {
         'utf8'
     );
 };
+```
+
+##### encodeHtml(str) [[&uarr;](#tools-)]
+
+Encodes a value as string for HTML output.
+
+```javascript
+// "&lt;strong&gt;TM+MK&lt;/strong&gt;"
+const ENCODED = this.tools.encodeHtml(
+    '<strong>TM+MK</strong>'
+);
+```
+
+##### homePath(paths) [[&uarr;](#tools-)]
+
+Returns a full, joined path relative to the `.generator-ego` inside the current user's home directory.
+
+```javascript
+// a possible result can be:
+// '/home/bgates/1/Two/3rd'
+const FULL_PATH = this.tools.homePath(
+    '1', 'Two', '3rd'
+);
 ```
