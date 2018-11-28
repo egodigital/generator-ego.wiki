@@ -16,6 +16,8 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [downloadGitRepo(repo, dest)](#downloadgitreporepo-dest-)
        * [encodeHtml(str)](#encodehtmlstr-)
        * [homePath(paths)](#homepathpaths-)
+       * [log()](#log-)
+       * [prompt()](#prompt-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -230,7 +232,7 @@ const ENCODED = this.tools.encodeHtml(
 
 ##### homePath(paths) [[&uarr;](#tools-)]
 
-Returns a full, joined path relative to the `.generator-ego` inside the current user's home directory.
+Returns a full, joined path relative to the `.generator-ego` folder, inside the current user's home directory.
 
 ```javascript
 // a possible result can be:
@@ -239,3 +241,32 @@ const FULL_PATH = this.tools.homePath(
     '1', 'Two', '3rd'
 );
 ```
+
+##### log() [[&uarr;](#tools-)]
+
+Short path to [generator's](http://yeoman.io/generator/Generator.html) `log()` function.
+
+```javascript
+this.log('Lorem ispum');
+```
+
+##### prompt() [[&uarr;](#tools-)]
+
+Short path to [generator's](http://yeoman.io/generator/Generator.html) `prompt()` function.
+
+s. [Inquirer.js](https://github.com/SBoudrias/Inquirer.js/) for more details.
+
+```javascript
+const RESULT = await this.prompt([{
+    type: 'input',
+    name: 'the_users_name',
+    message: 'Whats your name?:',
+    validate: (val) => {
+        return '' !== String(val).trim();
+    }
+}]);
+
+const NAME_VALUE = RESULT['the_users_name'];
+```
+
+
