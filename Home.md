@@ -12,6 +12,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [askForOpenVSCode(dir, files)](#askforopenvscodedir-files-)
        * [copyAll()](#copyall-)
        * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
+       * [createGitIgnore(outDir, entries)](#creategitignore-outdir-entries-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -154,3 +155,25 @@ this.tools.copyREADME('/source/dir', '/destination/dir', {
    'var_template_2': 23979,
 });
 ```
+
+A template can look like that:
+
+```ejs
+# My README
+
+* `var_template_1`: <%= var_template_1 %>
+* `var_template_2`: <%= var_template_2 %>
+```
+
+##### createGitIgnore(outDir, entries) [[&uarr;](#tools-)]
+
+Creates a '.gitignore' file in a specific directory.
+
+```javascript
+this.tools.createGitIgnore('/target/dir', [
+    'node_modules/',
+    'dist/**/*'
+]);
+```
+
+
