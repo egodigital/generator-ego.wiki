@@ -18,6 +18,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [homePath(paths)](#homepathpaths-)
        * [log()](#log-)
        * [prompt()](#prompt-)
+       * [runNPMInstall(dir)](#runnpminstalldir-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -270,4 +271,12 @@ const RESULT = await this.prompt([{
 const NAME_VALUE = RESULT['the_users_name'];
 ```
 
+##### runNPMInstall(dir) [[&uarr;](#tools-)]
 
+Executes `npm install` inside a directory.
+
+```javascript
+this.tools.runNPMInstall(
+    '/path/where/to/execute'
+);
+```
