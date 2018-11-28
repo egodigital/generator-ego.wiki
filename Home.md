@@ -59,7 +59,8 @@ exports.run = async function() {
     
     // create a '.generator-ego/my-template' and store all your
     // (template) file there, which should be copied to output
-    const TEMPLATES_DIR = this.tools.homePath('my-template');
+    const TEMPLATES_DIR = this.tools
+        .homePath('my-template');
 
     const NAME_AND_TITLE = await this.tools
         .askForNameAndTitle();
