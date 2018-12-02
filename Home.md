@@ -22,6 +22,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [log()](#log-)
        * [mkDestinationDir(name, throwIfExist)](#mkDestinationDirname-throwifexist-)
        * [prompt()](#prompt-)
+       * [require(id)](#requireid-)
        * [runNPMInstall(dir)](#runnpminstalldir-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
@@ -321,6 +322,19 @@ const RESULT = await this.tools.prompt([{
 }]);
 
 const NAME_VALUE = RESULT['the_users_name'];
+```
+
+##### require(id) [[&uarr;](#tools-)]
+
+Imports any module that can be accessed by [that generator](https://github.com/egodigital/generator-ego/blob/master/package.json).
+
+```json
+const moment = this.tools.require('moment');
+
+console.log(
+    moment.utc()
+          .format('DD.MM.YYYY')
+);
 ```
 
 ##### runNPMInstall(dir) [[&uarr;](#tools-)]
