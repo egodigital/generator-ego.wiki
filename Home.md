@@ -39,7 +39,7 @@ exports.generators = {
 
     'My first generator': async function() {
         // 'this' contains the underlying Generator
-        // instance: http://yeoman.io/generator/Generator.html
+        // instance based on: https://github.com/egodigital/generator-ego/blob/master/generators/app/index.js
 
         this.log(
             'From my 1st generator'
@@ -238,7 +238,7 @@ const fs = require('fs');
  **/
 exports.downloaded = async function(e) {
     // 'this' contains the underlying Generator
-    // instance based on: http://yeoman.io/generator/Generator.html
+    // instance based on: https://github.com/egodigital/generator-ego/blob/master/generators/app/index.js
 
     this.log("Hello from '.yo-ego.js' ,,, writing 'test.txt' ...");
     fs.writeFileSync(
