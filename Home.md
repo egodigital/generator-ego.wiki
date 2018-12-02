@@ -12,6 +12,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [askForOpenVSCode(dir, files)](#askforopenvscodedir-files-)
        * [copyAll()](#copyall-)
        * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
+       * [createEnv(outDir, values)](#createenvoutdir-values-)
        * [createGitIgnore(outDir, entries)](#creategitignoreoutdir-entries-)
        * [downloadGitRepo(repo, dest)](#downloadgitreporepo-dest-)
        * [encodeHtml(str)](#encodehtmlstr-)
@@ -170,6 +171,17 @@ A template can look like that:
 
 * `var_template_1`: <%= var_template_1 %>
 * `var_template_2`: <%= var_template_2 %>
+```
+
+##### createEnv(outDir, values) [[&uarr;](#tools-)]
+
+Creates an '.env' file in a specific directory.
+
+```javascript
+this.tools.createEnv('/target/dir', {
+    'TM': '1979-09-05',
+    'MK': 23091979
+});
 ```
 
 ##### createGitIgnore(outDir, entries) [[&uarr;](#tools-)]
