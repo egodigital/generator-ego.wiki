@@ -14,6 +14,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
        * [createEnv(outDir, values)](#createenvoutdir-values-)
        * [createGitIgnore(outDir, entries)](#creategitignoreoutdir-entries-)
+       * [download(str)](#downloadstr-)
        * [downloadGitRepo(repo, dest)](#downloadgitreporepo-dest-)
        * [encodeHtml(str)](#encodehtmlstr-)
        * [homePath(paths)](#homepathpaths-)
@@ -175,7 +176,7 @@ A template can look like that:
 
 ##### createEnv(outDir, values) [[&uarr;](#tools-)]
 
-Creates an '.env' file in a specific directory.
+Creates an `.env` file in a specific directory.
 
 ```javascript
 this.tools.createEnv('/target/dir', {
@@ -186,13 +187,23 @@ this.tools.createEnv('/target/dir', {
 
 ##### createGitIgnore(outDir, entries) [[&uarr;](#tools-)]
 
-Creates a '.gitignore' file in a specific directory.
+Creates a `.gitignore` file in a specific directory.
 
 ```javascript
 this.tools.createGitIgnore('/target/dir', [
     'node_modules/',
     'dist/**/*'
 ]);
+```
+
+##### download(url) [[&uarr;](#tools-)]
+
+Downloads a file from an URL.
+
+```javascript
+const FILE_AS_BUFFER = await this.tools.download(
+    'https://e-go-digital.com/site/templates/img/ego_digital_lg_md_sm.svg'
+);
 ```
 
 ##### downloadGitRepo(repo, dest) [[&uarr;](#tools-)]
