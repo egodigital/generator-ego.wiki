@@ -300,7 +300,7 @@ this.tools
 
 ##### mkDestinationDir(name, throwIfExist) [[&uarr;](#tools-)]
 
-Creates a sub folder in the destination directory.
+Creates a sub folder in the destination directory, especially for use as output directory for the generated project.
 
 ```javascript
 const FULL_PATH = this.tools
