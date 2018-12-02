@@ -58,7 +58,7 @@ exports.run = async function() {
     // 'this' contains the underlying Generator
     // instance based on: https://github.com/egodigital/generator-ego/blob/master/generators/app/index.js
     
-    // create a '.generator-ego/my-template' and store all your
+    // create a '${HOME}/.generator-ego/my-template' and store all your
     // (template) file there, which should be copied to output
     const TEMPLATES_DIR = this.tools
         .homePath('my-template');
