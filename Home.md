@@ -24,6 +24,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [prompt()](#prompt-)
        * [require(id)](#requireid-)
        * [runNPMInstall(dir)](#runnpminstalldir-)
+       * [toXml(obj, space)](#toxmlobj-spaces-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -344,5 +345,29 @@ Executes `npm install` inside a directory.
 ```javascript
 this.tools.runNPMInstall(
     '/path/where/to/execute'
+);
+```
+
+##### toXml(obj, spaces) [[&uarr;](#tools-)]
+
+Converts a XML object loaded by [fromXml()](#fromxmlxml-compact-) or [xml-js](https://www.npmjs.com/package/xml-js) back to a string.
+
+```javascript
+const XML_OBJ = this.tools.fromXml(
+    '<root>' + 
+    '<child_1 />' + 
+    '<child_2 tm="5979" mk="23979">' + 
+    'TM+MK' + 
+    '</child_2>' + 
+    '</root>'
+);
+
+XML_OBJ['elements'][0]  // root
+       ['elements'][1]  // child_2
+       ['elements'][0].text = "PZSUX";
+
+const XML_STR = this.tools.fromXml(
+    XML_OBJ,
+    2
 );
 ```
