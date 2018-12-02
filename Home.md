@@ -14,11 +14,12 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
        * [createEnv(outDir, values)](#createenvoutdir-values-)
        * [createGitIgnore(outDir, entries)](#creategitignoreoutdir-entries-)
-       * [download(str)](#downloadstr-)
+       * [download(url)](#downloadurl-)
        * [downloadGitRepo(repo, dest)](#downloadgitreporepo-dest-)
        * [encodeHtml(str)](#encodehtmlstr-)
        * [homePath(paths)](#homepathpaths-)
        * [log()](#log-)
+       * [mkDestinationDir(name, throwIfExist)](#mkDestinationDirname-throwifexist-)
        * [prompt()](#prompt-)
        * [runNPMInstall(dir)](#runnpminstalldir-)
 
@@ -274,6 +275,15 @@ Short path to [generator's](http://yeoman.io/generator/Generator.html) `log()` f
 ```javascript
 this.tools
     .log('Lorem ispum');
+```
+
+##### mkDestinationDir(name, throwIfExist) [[&uarr;](#tools-)]
+
+Creates a sub folder in the destination directory.
+
+```javascript
+const FULL_PATH = this.tools
+                      .mkDestinationDir('My sub folder');
 ```
 
 ##### prompt() [[&uarr;](#tools-)]
