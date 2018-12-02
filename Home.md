@@ -56,7 +56,7 @@ The `my-2nd-generator.js` can look like that:
 ```javascript
 exports.run = async function() {
     // 'this' contains the underlying Generator
-    // instance based on: http://yeoman.io/generator/Generator.html
+    // instance based on: https://github.com/egodigital/generator-ego/blob/master/generators/app/index.js
     
     // create a '.generator-ego/my-template' and store all your
     // (template) file there, which should be copied to output
