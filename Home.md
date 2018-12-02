@@ -25,6 +25,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [require(id)](#requireid-)
        * [runNPMInstall(dir)](#runnpminstalldir-)
        * [toXml(obj, space)](#toxmlobj-spaces-)
+       * [unzip(file)](#unzipfile-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -369,5 +370,19 @@ XML_OBJ['elements'][0]  // root
 const XML_STR = this.tools.toXml(
     XML_OBJ,
     2
+);
+```
+
+##### unzip(file) [[&uarr;](#tools-)]
+
+Unzips a file.
+
+s. [node-zip](https://www.npmjs.com/package/node-zip) for more information.
+
+```javascript
+const fs = require('fs');
+
+const ZIP = this.tools.unzip(
+    fs.readFileSync('/path/to/zip/file')    
 );
 ```
