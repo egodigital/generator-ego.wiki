@@ -17,6 +17,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [download(url)](#downloadurl-)
        * [downloadGitRepo(repo, dest)](#downloadgitreporepo-dest-)
        * [encodeHtml(str)](#encodehtmlstr-)
+       * [fromXml(xml, compact)](#fromxmlxml-compact-)
        * [homePath(paths)](#homepathpaths-)
        * [log()](#log-)
        * [mkDestinationDir(name, throwIfExist)](#mkDestinationDirname-throwifexist-)
@@ -253,6 +254,23 @@ Encodes a value as string for HTML output.
 // "&lt;strong&gt;TM+MK&lt;/strong&gt;"
 const ENCODED = this.tools.encodeHtml(
     '<strong>TM+MK</strong>'
+);
+```
+
+##### fromXml(xml, compact) [[&uarr;](#tools-)]
+
+Creates a XML object from a string.
+
+s. [xml-js](https://www.npmjs.com/package/xml-js) for more information.
+
+```javascript
+const XML = this.tools.fromXml(
+    '<root>' + 
+    '<child_1 />' + 
+    '<child_2 tm="5979" mk="23979">' + 
+    'TM+MK' + 
+    '</child_2>' + 
+    '</root>'
 );
 ```
 
