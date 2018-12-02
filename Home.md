@@ -364,9 +364,9 @@ const XML_OBJ = this.tools.fromXml(
 
 XML_OBJ['elements'][0]  // root
        ['elements'][1]  // child_2
-       ['elements'][0].text = "PZSUX";
+       ['elements'][0].text = "XUSZP";
 
-const XML_STR = this.tools.fromXml(
+const XML_STR = this.tools.toXml(
     XML_OBJ,
     2
 );
