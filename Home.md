@@ -295,7 +295,7 @@ Short path to [generator's](http://yeoman.io/generator/Generator.html) `log()` f
 
 ```javascript
 this.tools
-    .log('Lorem ispum');
+    .log('Lorem ipsum');
 ```
 
 ##### mkDestinationDir(name, throwIfExist) [[&uarr;](#tools-)]
