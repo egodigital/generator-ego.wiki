@@ -25,6 +25,8 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [log()](#log-)
        * [mkDestinationDir(name, throwIfExist)](#mkDestinationDirname-throwifexist-)
        * [prompt()](#prompt-)
+       * [promptList(message, list, opts)](#promptlistmessage-list-opts-)
+       * [promptString(message, opts)](#promptstringmessage-opts-)
        * [require(id)](#requireid-)
        * [runNPMInstall(dir)](#runnpminstalldir-)
        * [toXml(obj, space)](#toxmlobj-spaces-)
@@ -388,6 +390,38 @@ const RESULT = await this.tools.prompt([{
 }]);
 
 const NAME_VALUE = RESULT['the_users_name'];
+```
+
+##### promptList(message, list, opts) [[&uarr;](#tools-)]
+
+Select an item from a list in the console.
+
+```javascript
+const VALUE = await this.tools.promptList(
+    'Select a car:',
+    [ 'e.GO Life 20', 'e.GO Life 40', 'e.GO Life 60' ],
+    {
+        default: 'e.GO Life 20'
+    }
+);
+```
+
+##### promptString(message, opts) [[&uarr;](#tools-)]
+
+Ask the user for a string in the console.
+
+```javascript
+const VALUE = await this.tools.promptString(
+    'Input your company's name:',
+    {
+        default: 'e.GO Digital GmbH',
+        validator: (val) => {
+            return '' !== String(val).trim();
+        }
+        // shorter:
+        // validator: true
+    }
+);
 ```
 
 ##### require(id) [[&uarr;](#tools-)]
