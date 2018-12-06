@@ -7,6 +7,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
 1. [Additional generators](#additional-generators-)
    * [API](#api-)
      * [tools](#tools-)
+       * [asArray(val)](#asarrayval-)
        * [askForGitInit(dir)](#askforgitinitdir-)
        * [askForNameAndTitle()](#askfornameandtitle-)
        * [askForOpenVSCode(dir, files)](#askforopenvscodedir-files-)
@@ -106,6 +107,24 @@ exports.run = async function() {
 #### tools [[&uarr;](#api-)]
 
 The `tools` namespace contains a look of useful methods, which extends the underlying generator instance.
+
+##### asArray(val) [[&uarr;](#tools-)]
+
+Keeps sure a value is an array.
+
+```javascript
+// [ 123 ]
+const RES_1 = this.tools.asArray(123);
+
+// [ 11, 33 ]
+const RES_2 = this.tools.asArray([11, null, 33]);
+
+// [ 111, null, 333 ]
+const RES_3 = this.tools.asArray([111, null, 333]);
+
+// [ ]
+const RES_1 = this.tools.asArray(null);
+```
 
 ##### askForGitInit(dir) [[&uarr;](#tools-)]
 
