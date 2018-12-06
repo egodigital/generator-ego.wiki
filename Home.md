@@ -416,10 +416,10 @@ const VALUE = await this.tools.promptString(
     {
         default: 'e.GO Digital GmbH',
         validator: (val) => {
+            // shorter:
+            // validator: true
             return '' !== String(val).trim();
         }
-        // shorter:
-        // validator: true
     }
 );
 ```
