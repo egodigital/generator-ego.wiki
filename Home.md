@@ -412,12 +412,12 @@ Ask the user for a string in the console.
 
 ```javascript
 const VALUE = await this.tools.promptString(
-    'Input your company's name:',
+    "Input your company's name:",
     {
-        default: 'e.GO Digital GmbH',
-        validator: (val) => {
+        "default": 'e.GO Digital GmbH',
+        "validator": (val) => {
             // shorter:
-            // validator: true
+            // validator = (true)
             return '' !== String(val).trim();
         }
     }
