@@ -429,7 +429,7 @@ const VALUE = await this.tools.promptString(
 
 Imports any module that can be accessed by [that generator](https://github.com/egodigital/generator-ego/blob/master/package.json).
 
-```json
+```javascript
 const moment = this.tools.require('moment');
 
 console.log(
