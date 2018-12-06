@@ -15,6 +15,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
        * [createEnv(outDir, values)](#createenvoutdir-values-)
        * [createGitIgnore(outDir, entries)](#creategitignoreoutdir-entries-)
+       * [doesMatch(val, patterns)](#doesmatchval-patterns-)
        * [download(url)](#downloadurl-)
        * [downloadGitRepo(repo, dest)](#downloadgitreporepo-dest-)
        * [encodeHtml(str)](#encodehtmlstr-)
@@ -219,6 +220,30 @@ this.tools.createGitIgnore('/target/dir', [
     'node_modules/',
     'dist/**/*'
 ]);
+```
+
+##### doesMatch(val, patterns) [[&uarr;](#tools-)]
+
+Checks if a string value matches at least one [minimatch pattern](https://github.com/isaacs/minimatch).
+
+```javascript
+// (true)
+const RES_1 = this.tools.doesMatch(
+    'index.ts',
+    [ '**/*.ts' ]
+);
+
+// (false)
+const RES_2 = this.tools.doesMatch(
+    'index.js',
+    [ '**/*.js' ]
+);
+
+// (true)
+const RES_3 = this.tools.doesMatch(
+    'index.js',
+    [ '**/*.ts', '**/*.js' ]
+);
 ```
 
 ##### download(url) [[&uarr;](#tools-)]
