@@ -457,10 +457,10 @@ Returns a value as a string.
 const VAL_1 = this.tools.toStringSafe(111);
 
 // ''
-const VAL_1 = this.tools.toStringSafe(null);
+const VAL_2 = this.tools.toStringSafe(null);
 
 // 'TM'
-const VAL_1 = this.tools.toStringSafe(undefined, 'TM');
+const VAL_3 = this.tools.toStringSafe(undefined, 'TM');
 ```
 
 ##### toXml(obj, spaces) [[&uarr;](#tools-)]
