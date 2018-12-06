@@ -10,6 +10,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [askForGitInit(dir)](#askforgitinitdir-)
        * [askForNameAndTitle()](#askfornameandtitle-)
        * [askForOpenVSCode(dir, files)](#askforopenvscodedir-files-)
+       * [copy(from, to, patterns, excludes)](#copyfrom-to-patterns-excludes-)
        * [copyAll()](#copyall-)
        * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
        * [createEnv(outDir, values)](#createenvoutdir-values-)
@@ -148,6 +149,25 @@ const OPTIONAL_FILES_TO_OPEN = [
 await this.tools
           .askForOpenVSCode('/the/dir/vscode/should/open/after/start',
                             OPTIONAL_FILES_TO_OPEN);
+```
+
+##### copy(from, to, patterns, excludes) [[&uarr;](#tools-)]
+
+Copies files from a source to a destination by [global patterns](https://github.com/isaacs/minimatch).
+
+```javascript
+const FILES_TO_COPY = [
+    '**/*.ts'
+];
+
+const FILES_TO_EXCLUDE = [
+    '/index.ts'
+];
+
+this.tools
+    .copy('/source/dir', '/destination/dir',
+          FILES_TO_COPY,
+          FILES_TO_EXCLUDE);
 ```
 
 ##### copyAll() [[&uarr;](#tools-)]
