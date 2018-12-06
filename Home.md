@@ -123,7 +123,7 @@ const RES_2 = this.tools.asArray([11, null, 33]);
 const RES_3 = this.tools.asArray([111, null, 333]);
 
 // [ ]
-const RES_1 = this.tools.asArray(null);
+const RES_4 = this.tools.asArray(null);
 ```
 
 ##### askForGitInit(dir) [[&uarr;](#tools-)]
