@@ -29,6 +29,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [promptString(message, opts)](#promptstringmessage-opts-)
        * [require(id)](#requireid-)
        * [runNPMInstall(dir)](#runnpminstalldir-)
+       * [toStringSafe(val, defaultValue)](#tostringsafeval-defaultValue-)
        * [toXml(obj, space)](#toxmlobj-spaces-)
        * [unzip(file)](#unzipfile-)
 
@@ -445,6 +446,21 @@ Executes `npm install` inside a directory.
 this.tools.runNPMInstall(
     '/path/where/to/execute'
 );
+```
+
+##### toStringSafe(val, defaultValue) [[&uarr;](#tools-)]
+
+Returns a value as a string.
+
+```javascript
+// '111'
+const VAL_1 = this.tools.toStringSafe(111);
+
+// ''
+const VAL_1 = this.tools.toStringSafe(null);
+
+// 'TM'
+const VAL_1 = this.tools.toStringSafe(undefined, 'TM');
 ```
 
 ##### toXml(obj, spaces) [[&uarr;](#tools-)]
