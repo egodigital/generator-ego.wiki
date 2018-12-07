@@ -32,6 +32,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [promptString(message, opts)](#promptstringmessage-opts-)
        * [require(id)](#requireid-)
        * [runNPMInstall(dir)](#runnpminstalldir-)
+       * [sortObjectByKey(obj, keySelector)](#sortobjectbykeyobj-keyselector-)
        * [toStringSafe(val, defaultValue)](#tostringsafeval-defaultValue-)
        * [toXml(obj, space)](#toxmlobj-spaces-)
        * [unzip(file)](#unzipfile-)
@@ -456,6 +457,8 @@ const VALUE = await this.tools.promptList(
 
 ##### promptMultiSelect(message, items) [[&uarr;](#tools-)]
 
+Select one or more items from a list in the console.
+
 ```javascript
 const VALUES = await this.tools.promptMultiSelect(
     'Select one or more cars:',
@@ -509,6 +512,37 @@ Executes `npm install` inside a directory.
 ```javascript
 this.tools.runNPMInstall(
     '/path/where/to/execute'
+);
+```
+
+#### sortObjectByKey(obj, keySelector) [[&uarr;](#tools-)]
+
+Creates a clone of an object and sort its keys.
+
+```javascript
+const OBJ = {
+    'TM': 5979,
+    'tm': '19790905',
+    'MK': 23979
+};
+
+// {
+//   "MK": 23979,
+//   "TM": 5979,
+//   'tm': '19790905',
+// }
+const CLONE_1 = this.tools.sortObjectByKey(
+    OBJ
+);
+
+// {
+//   "MK": 23979,
+//   'tm': '19790905',
+//   "TM": 5979,
+// }
+const CLONE_2 = this.tools.sortObjectByKey(
+    OBJ,
+    o => o
 );
 ```
 
