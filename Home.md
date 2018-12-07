@@ -20,7 +20,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [createGitIgnore(outDir, entries)](#creategitignoreoutdir-entries-)
        * [doesMatch(val, patterns)](#doesmatchval-patterns-)
        * [download(url)](#downloadurl-)
-       * [downloadGitRepo(repo, dest)](#downloadgitreporepo-dest-)
+       * [downloadGitRepo(repo, dest, opts)](#downloadgitreporepo-dest-opts-)
        * [encodeHtml(str)](#encodehtmlstr-)
        * [fromXml(xml, compact)](#fromxmlxml-compact-)
        * [homePath(paths)](#homepathpaths-)
@@ -326,14 +326,17 @@ const FILE_AS_BUFFER = await this.tools.download(
 );
 ```
 
-##### downloadGitRepo(repo, dest) [[&uarr;](#tools-)]
+##### downloadGitRepo(repo, dest, opts) [[&uarr;](#tools-)]
 
 Downloads a Git repository to a specific directory.
 
 ```javascript
 await this.tools.downloadGitRepo(
     'https://github.com/egodigital/generator-ego',
-    '/path/to/target'
+    '/path/to/target',
+    {
+        'tag': 'some data for the script, can be any kind of JavaScript value'
+    }
 );
 ```
 
@@ -349,6 +352,7 @@ const fs = require('fs');
  *   "dir": <the root directory of the downloaded git repository>
  *   "generator": <the underlying generator instance>
  *   "repository": <the path / url of the downloaded repository>
+ *   "tag": <value from 'opts.tag' property of 'downloadGitRepo()' method, if defined>
  * }
  **/
 exports.downloaded = async function(e) {
