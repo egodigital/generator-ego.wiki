@@ -11,6 +11,8 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [askForGitInit(dir)](#askforgitinitdir-)
        * [askForNameAndTitle()](#askfornameandtitle-)
        * [askForOpenVSCode(dir, files)](#askforopenvscodedir-files-)
+       * [compareValues(x, y)](#comparevaluesx-y-)
+       * [compareValuesBy(x, y, selector)](#comparevaluesbyx-y-selector-)
        * [copy(from, to, patterns, excludes)](#copyfrom-to-patterns-excludes-)
        * [copyAll()](#copyall-)
        * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
@@ -172,6 +174,50 @@ const OPTIONAL_FILES_TO_OPEN = [
 await this.tools
           .askForOpenVSCode('/the/dir/vscode/should/open/after/start',
                             OPTIONAL_FILES_TO_OPEN);
+```
+
+##### compareValues(x, y) [[&uarr;](#tools-)]
+
+Compares two values for sorting.
+
+```javascript
+// -1
+const VAL_1 = this.tools.compareValues(5979, 23979);
+// 0
+const VAL_2 = this.tools.compareValues('5979', '5979');
+// 1
+const VAL_3 = this.tools.compareValues(23979, 5979);
+```
+
+##### compareValuesBy(x, y, selector) [[&uarr;](#tools-)]
+
+Compares two values for sorting by using a selector.
+
+```javascript
+const OBJ_1 = {
+    name: 'TM',
+    sortValue: 5979
+};
+const OBJ_2 = {
+    name: 'MK',
+    sortValue: 23979
+};
+
+// -1
+const VAL_1 = this.tools.compareValuesBy(
+    OBJ_1, OBJ_2,
+    obj => obj.sortValue
+);
+// 0
+const VAL_2 = this.tools.compareValuesBy(
+    OBJ_1, OBJ_1,
+    obj => obj.sortValue
+);
+// 1
+const VAL_3 = this.tools.compareValuesBy(
+    OBJ_2, OBJ_1,
+    obj => obj.sortValue
+);
 ```
 
 ##### copy(from, to, patterns, excludes) [[&uarr;](#tools-)]
