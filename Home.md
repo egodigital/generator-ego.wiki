@@ -350,6 +350,7 @@ const fs = require('fs');
 /**
  * e: {
  *   "dir": <the root directory of the downloaded git repository>
+ *   "event": <name of the event that is called: 'downloaded'>
  *   "generator": <the underlying generator instance>
  *   "repository": <the path / url of the downloaded repository>
  *   "tag": <value from 'opts.tag' property of 'downloadGitRepo()' method, if defined>
