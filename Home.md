@@ -28,6 +28,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [mkDestinationDir(name, throwIfExist)](#mkDestinationDirname-throwifexist-)
        * [prompt()](#prompt-)
        * [promptList(message, list, opts)](#promptlistmessage-list-opts-)
+       * [promptMultiSelect(message, items)](#promptmultiselectmessage-items-)
        * [promptString(message, opts)](#promptstringmessage-opts-)
        * [require(id)](#requireid-)
        * [runNPMInstall(dir)](#runnpminstalldir-)
@@ -450,6 +451,23 @@ const VALUE = await this.tools.promptList(
     {
         default: 'e.GO Life 20'
     }
+);
+```
+
+##### promptMultiSelect(message, items) [[&uarr;](#tools-)]
+
+```javascript
+const VALUES = await this.tools.promptMultiSelect(
+    'Select one or more cars:',
+    [{
+        name: 'e.GO Life 20',
+        checked: true
+    }, {
+        name: 'e.GO Life 40',
+        checked: true
+    }, {
+        name: 'e.GO Life 60'
+    }]
 );
 ```
 
