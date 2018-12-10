@@ -6,6 +6,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
 
 1. [Additional generators](#additional-generators-)
    * [API](#api-)
+     * [logger](#logger-)
      * [tools](#tools-)
        * [asArray(val)](#asarrayval-)
        * [askForGitInit(dir)](#askforgitinitdir-)
@@ -110,6 +111,10 @@ exports.run = async function() {
 ```
 
 ### API [[&uarr;](#additional-generators-)]
+
+#### logger [[&uarr;](#api-)]
+
+An instance of a [Signale logger](https://www.npmjs.com/package/signale).
 
 #### tools [[&uarr;](#api-)]
 
