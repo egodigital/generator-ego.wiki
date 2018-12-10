@@ -405,6 +405,19 @@ const XML = this.tools.fromXml(
 );
 ```
 
+##### hasSSHKeys() [[&uarr;](#tools-)]
+
+Checks if current user has SSH keys stored inside its home directory.
+
+```javascript
+if (this.tools.hasSSHKeys()) {
+    // 'id_rsa' and 'id_rsa.pub'
+    // were found in '${HOME}/.ssh'
+} else {
+    // no keys found
+}
+```
+
 ##### homePath(paths) [[&uarr;](#tools-)]
 
 Returns a full, joined path relative to the `.generator-ego` folder, inside the current user's home directory.
@@ -415,6 +428,30 @@ Returns a full, joined path relative to the `.generator-ego` folder, inside the 
 const FULL_PATH = this.tools.homePath(
     '1', 'Two', '3rd'
 );
+```
+
+##### isDir() [[&uarr;](#tools-)]
+
+Checks if a path exists and is a directory.
+
+```javascript
+if (this.tools.isDir('/path/to/check')) {
+    this.log('Directory');
+} else {
+    this.log('NO Directory!');
+}
+```
+
+##### isFile() [[&uarr;](#tools-)]
+
+Checks if a path exists and is a file.
+
+```javascript
+if (this.tools.isFile('/path/to/check')) {
+    this.log('File');
+} else {
+    this.log('NO File!');
+}
 ```
 
 ##### log() [[&uarr;](#tools-)]
