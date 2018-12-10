@@ -618,7 +618,7 @@ const CLONE_1 = this.tools.sortObjectByKey(
 // }
 const CLONE_2 = this.tools.sortObjectByKey(
     OBJ,
-    o => o
+    objKey => objKey
 );
 ```
 
