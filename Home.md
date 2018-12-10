@@ -430,7 +430,7 @@ const FULL_PATH = this.tools.homePath(
 );
 ```
 
-##### isDir() [[&uarr;](#tools-)]
+##### isDir(path) [[&uarr;](#tools-)]
 
 Checks if a path exists and is a directory.
 
@@ -442,7 +442,7 @@ if (this.tools.isDir('/path/to/check')) {
 }
 ```
 
-##### isFile() [[&uarr;](#tools-)]
+##### isFile(path) [[&uarr;](#tools-)]
 
 Checks if a path exists and is a file.
 
