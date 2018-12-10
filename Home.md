@@ -214,6 +214,10 @@ const OBJ_2 = {
     name: 'MK',
     sortValue: 23979
 };
+const OBJ_3 = {
+    name: 'tm',
+    sortValue: 5979
+};
 
 // -1
 const VAL_1 = this.tools.compareValuesBy(
@@ -222,7 +226,7 @@ const VAL_1 = this.tools.compareValuesBy(
 );
 // 0
 const VAL_2 = this.tools.compareValuesBy(
-    OBJ_1, OBJ_1,
+    OBJ_1, OBJ_3,
     obj => obj.sortValue
 );
 // 1
