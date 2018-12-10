@@ -29,6 +29,8 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [isDir(path)](#isdirpath-)
        * [isFile(path)](#isfilepath-)
        * [log()](#log-)
+       * [logInteractive(scope, func)](#loginteractivescope-func-)
+       * [logInteractiveSync(scope, func)](#loginteractivesyncscope-func-)
        * [mkDestinationDir(name, throwIfExist)](#mkDestinationDirname-throwifexist-)
        * [prompt()](#prompt-)
        * [promptList(message, list, opts)](#promptlistmessage-list-opts-)
@@ -461,6 +463,26 @@ Short path to [generator's](http://yeoman.io/generator/Generator.html) `log()` f
 ```javascript
 this.tools
     .log('Lorem ipsum');
+```
+
+##### logInteractive(scope, func) [[&uarr;](#tools-)]
+
+Invokes a function for log interactivly.
+
+```javascript
+await this.tools.logInteractive('my scope', async (logger) => {
+    // 'logger', s. https://www.npmjs.com/package/signale
+});
+```
+
+##### logInteractiveSync(scope, func) [[&uarr;](#tools-)]
+
+Invokes a function for log interactivly (synchronously).
+
+```javascript
+this.tools.logInteractiveSync('my scope', (logger) => {
+    // 'logger', s. https://www.npmjs.com/package/signale
+});
 ```
 
 ##### mkDestinationDir(name, throwIfExist) [[&uarr;](#tools-)]
