@@ -38,6 +38,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [promptString(message, opts)](#promptstringmessage-opts-)
        * [require(id)](#requireid-)
        * [runNPMInstall(dir)](#runnpminstalldir-)
+       * [sleep(ms)](#sleepms-)
        * [sortObjectByKey(obj, keySelector)](#sortobjectbykeyobj-keyselector-)
        * [toStringSafe(val, defaultValue)](#tostringsafeval-defaultValue-)
        * [toXml(obj, space)](#toxmlobj-spaces-)
@@ -589,6 +590,14 @@ Executes `npm install` inside a directory.
 this.tools.runNPMInstall(
     '/path/where/to/execute'
 );
+```
+
+##### sleep(ms) [[&uarr;](#tools-)]
+
+[Promise](https://developer.mozilla.org/de/docs/Web/JavaScript/Reference/Global_Objects/Promise) version of [setTimeout()](https://developer.mozilla.org/de/docs/Web/API/WindowTimers/setTimeout) function.
+
+```javascript
+await this.tools.sleep(5979);
 ```
 
 ##### sortObjectByKey(obj, keySelector) [[&uarr;](#tools-)]
