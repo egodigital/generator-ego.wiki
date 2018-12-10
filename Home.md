@@ -123,7 +123,7 @@ An instance of a [Signale logger](https://www.npmjs.com/package/signale).
 
 #### tools [[&uarr;](#api-)]
 
-The `tools` namespace contains a look of useful methods, which extends the underlying generator instance.
+The `tools` namespace contains a look of useful methods, which extends the underlying generator instance. Have a look at [tools.js](https://github.com/egodigital/generator-ego/blob/master/generators/app/tools.js) file for more details.
 
 ##### asArray(val) [[&uarr;](#tools-)]
 
