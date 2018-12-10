@@ -43,6 +43,8 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [toStringSafe(val, defaultValue)](#tostringsafeval-defaultValue-)
        * [toXml(obj, space)](#toxmlobj-spaces-)
        * [unzip(file)](#unzipfile-)
+       * [withSpinner(textOrOptions, func)](#withspinnertextoptions-func-)
+       * [withSpinnerSync(textOrOptions, func)](#withspinnersynctextoptions-func-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
@@ -687,4 +689,24 @@ const ZIP = this.tools.unzip(
 const ZIP_BY_PATH = this.tools.unzip(
     '/path/to/zip/file'  
 );
+```
+
+##### withSpinner(textOrOptions, func) [[&uarr;](#tools-)]
+
+Invokes an action for a spinner (text).
+
+```javascript
+await this.tools.withSpinner(async (spinner) => {
+    // spinner => s. https://github.com/sindresorhus/ora
+});
+```
+
+##### withSpinnerSync(textOrOptions, func) [[&uarr;](#tools-)]
+
+Invokes an action for a spinner (text) synchronously.
+
+```javascript
+this.tools.withSpinnerSync((spinner) => {
+    // spinner => s. https://github.com/sindresorhus/ora
+});
 ```
