@@ -587,7 +587,7 @@ this.tools.runNPMInstall(
 );
 ```
 
-#### sortObjectByKey(obj, keySelector) [[&uarr;](#tools-)]
+##### sortObjectByKey(obj, keySelector) [[&uarr;](#tools-)]
 
 Creates a clone of an object and sort its keys.
 
