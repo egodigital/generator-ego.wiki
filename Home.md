@@ -43,8 +43,8 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [toStringSafe(val, defaultValue)](#tostringsafeval-defaultValue-)
        * [toXml(obj, space)](#toxmlobj-spaces-)
        * [unzip(file)](#unzipfile-)
-       * [withSpinner(textOrOptions, func)](#withspinnertextoptions-func-)
-       * [withSpinnerSync(textOrOptions, func)](#withspinnersynctextoptions-func-)
+       * [withSpinner(textOrOptions, func)](#withspinnertextoroptions-func-)
+       * [withSpinnerSync(textOrOptions, func)](#withspinnersynctextoroptions-func-)
 
 ## Additional generators [[&uarr;](#table-of-contents)]
 
