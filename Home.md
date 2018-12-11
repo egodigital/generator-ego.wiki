@@ -696,7 +696,7 @@ const ZIP_BY_PATH = this.tools.unzip(
 Invokes an action for a spinner (text).
 
 ```javascript
-await this.tools.withSpinner(async (spinner) => {
+await this.tools.withSpinner('Lorem ipsum', async (spinner) => {
     // spinner => s. https://github.com/sindresorhus/ora
 });
 ```
@@ -706,7 +706,7 @@ await this.tools.withSpinner(async (spinner) => {
 Invokes an action for a spinner (text) synchronously.
 
 ```javascript
-this.tools.withSpinnerSync((spinner) => {
+this.tools.withSpinnerSync('Lorem ipsum', (spinner) => {
     // spinner => s. https://github.com/sindresorhus/ora
 });
 ```
