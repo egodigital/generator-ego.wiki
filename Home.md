@@ -121,7 +121,7 @@ exports.run = async function() {
 
 ### API [[&uarr;](#additional-generators-)]
 
-#### egoose
+#### egoose [[&uarr;](#api-)]
 
 s. [@egodigital/egoose](https://github.com/egodigital/egoose)
 
