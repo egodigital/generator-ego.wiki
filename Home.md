@@ -6,6 +6,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
 
 1. [Additional generators](#additional-generators-)
    * [API](#api-)
+     * [egoose](#egoose-)
      * [logger](#logger-)
      * [tools](#tools-)
        * [asArray(val)](#asarrayval-)
@@ -119,6 +120,10 @@ exports.run = async function() {
 ```
 
 ### API [[&uarr;](#additional-generators-)]
+
+#### egoose
+
+s. [@egodigital/egoose](https://github.com/egodigital/egoose)
 
 #### logger [[&uarr;](#api-)]
 
