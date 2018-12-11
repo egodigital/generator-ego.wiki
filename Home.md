@@ -685,7 +685,7 @@ const ZIP = this.tools.unzip(
     fs.readFileSync('/path/to/zip/file')    
 );
 
-// you can also submit the file instead
+// you can also submit the file path instead
 const ZIP_BY_PATH = this.tools.unzip(
     '/path/to/zip/file'  
 );
