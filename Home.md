@@ -382,7 +382,7 @@ exports.downloaded = async function(e) {
     // 'this' contains the underlying Generator
     // instance based on: https://github.com/egodigital/generator-ego/blob/master/generators/app/index.js
 
-    this.log("Hello from '.yo-ego.js' ,,, writing 'test.txt' ...");
+    this.log("Hello from '.yo-ego.js', writing 'test.txt' ...");
     fs.writeFileSync(
         e.dir + '/test.txt',
         `Test from downloaded Git repo: ${ new Date() }`,
