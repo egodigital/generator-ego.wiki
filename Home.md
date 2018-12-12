@@ -246,7 +246,7 @@ const VAL_3 = this.tools.compareValuesBy(
 
 ##### copy(from, to, patterns, excludes) [[&uarr;](#tools-)]
 
-Copies files from a source to a destination by [global patterns](https://github.com/isaacs/minimatch).
+Copies files from a source to a destination by [glob patterns](https://github.com/isaacs/minimatch).
 
 ```javascript
 const FILES_TO_COPY = [
