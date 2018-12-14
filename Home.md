@@ -121,6 +121,8 @@ exports.run = async function() {
 
 ### API [[&uarr;](#additional-generators-)]
 
+The current sections describes all available namespaces and properties inside the generator's instance:
+
 #### egoose [[&uarr;](#api-)]
 
 s. [@egodigital/egoose](https://github.com/egodigital/egoose)
