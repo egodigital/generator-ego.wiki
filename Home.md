@@ -9,7 +9,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
      * [egoose](#egoose-)
      * [logger](#logger-)
      * [tools](#tools-)
-       * [asArray(val)](#asarrayval-)
+       * [asArray(val, noEmpty)](#asarrayval-noempty-)
        * [askForGitInit(dir)](#askforgitinitdir-)
        * [askForNameAndTitle()](#askfornameandtitle-)
        * [askForOpenVSCode(dir, files)](#askforopenvscodedir-files-)
@@ -135,7 +135,7 @@ An instance of a [Signale logger](https://www.npmjs.com/package/signale).
 
 The `tools` namespace contains a look of useful methods, which extends the underlying generator instance. Have a look at [tools.js](https://github.com/egodigital/generator-ego/blob/master/generators/app/tools.js) file for more details.
 
-##### asArray(val) [[&uarr;](#tools-)]
+##### asArray(val, noEmpty) [[&uarr;](#tools-)]
 
 Keeps sure a value is an array.
 
