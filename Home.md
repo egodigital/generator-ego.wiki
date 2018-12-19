@@ -329,7 +329,7 @@ const RES_1 = this.tools.doesMatch(
 
 // (false)
 const RES_2 = this.tools.doesMatch(
-    'index.js',
+    'index.ts',
     [ '**/*.js' ]
 );
 
