@@ -147,7 +147,7 @@ const RES_1 = this.tools.asArray(123);
 const RES_2 = this.tools.asArray([11, null, 33]);
 
 // [ 111, null, 333 ]
-const RES_3 = this.tools.asArray([111, null, 333]);
+const RES_3 = this.tools.asArray([111, null, 333], false);
 
 // [ ]
 const RES_4 = this.tools.asArray(null);
