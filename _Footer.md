@@ -1,0 +1,1 @@
+<p align="center">licensed under <a href="https://www.gnu.org/licenses/fdl.html" target="_blank">GDFL 1.3</a> - &copy; <a href="https://e-go-digital.com/" target="_blank">e.GO Digital GmbH</a></p>
