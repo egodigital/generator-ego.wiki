@@ -15,6 +15,7 @@ This following wiki describes how to use the `ego` generator for [Yeoman](http:/
        * [askForOpenVSCode(dir, files)](#askforopenvscodedir-files-)
        * [compareValues(x, y)](#comparevaluesx-y-)
        * [compareValuesBy(x, y, selector)](#comparevaluesbyx-y-selector-)
+       * [confirm(message, opts)](#confirmmessage-opts-)
        * [copy(from, to, patterns, excludes)](#copyfrom-to-patterns-excludes-)
        * [copyAll()](#copyall-)
        * [copyREADME(from, to, data)](#copyreadmefrom-to-data-)
@@ -243,6 +244,20 @@ const VAL_2 = this.tools.compareValuesBy(
 const VAL_3 = this.tools.compareValuesBy(
     OBJ_2, OBJ_1,
     obj => obj.sortValue
+);
+```
+
+##### confirm(message, opts) [[&uarr;](#tools-)]
+
+Prompts for a message to confirm.
+
+```javascript
+// Boolean
+const IS_SURE = await this.tools.confirm(
+    'Are you sure?',
+    {
+        'default': false
+    }
 );
 ```
 
